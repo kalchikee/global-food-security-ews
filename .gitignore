@@ -50,3 +50,6 @@ credentials.toml
 
 # Logs
 *.log
+
+# Local setup helpers
+setup_github.ps1
